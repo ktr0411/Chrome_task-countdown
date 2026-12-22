@@ -1,0 +1,207 @@
+:root {
+  --bg-color: #ffffff;
+  --text-color: #333333;
+  --deadline-text-color: #d9534f;
+}
+
+[data-theme="dark"] {
+  --bg-color: #474747;
+  --text-color: #f0f0f0;
+  --deadline-text-color: #f2a6a4;
+}
+
+[data-color="magenta"] {
+  --btn-color: #fe63ae;
+  --btn-hover-color: #7f0d44;
+}
+
+[data-color="yellow"] {
+  --btn-color: rgb(255, 196, 0);
+  --btn-hover-color: rgb(117, 94, 11);
+}
+
+[data-color="lightgreen"] {
+  --btn-color: #28b14c;
+  --btn-hover-color: #0a4319;
+}
+
+[data-color="lightblue"] {
+  --btn-color: #1eb8ff;
+  --btn-hover-color: #1b518a;
+}
+
+body {
+  width: 250px; 
+  font-family: sans-serif; 
+  padding: 10px; 
+  margin: 0; 
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  background-color: var(--bg-color);
+  padding: 8px;
+  border-bottom: 1px solid #ccc;
+  z-index: 100;
+}
+
+.tab-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.tab-btn {
+  padding: 8px 16px;
+  cursor: pointer;
+  border: 1px solid #888;
+  background-color: #f5f5f5;
+  border-radius: 4px;
+}
+
+.tab-btn:hover {
+  background-color: #dcdada;
+}
+
+.tab-btn.active {
+  background-color: var(--btn-color);
+  color: #fff;
+  border-color: var(--btn-color);
+}
+
+.content-area {
+  display: none;
+  padding: 20px;
+}
+
+.content-area.active {
+  display: block;
+}
+
+.add-btn-sample.non-active {
+  background: #c6c8c9;
+  color: black;
+  border: none;
+  padding: 12px 32px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.add-btn-sample.is-active {
+  background: var(--btn-color);
+  color: white;
+  border: none;
+  padding: 12px 32px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.add-btn-sample.is-active:hover {
+  background: var(--btn-hover-color);
+}
+
+.add-btn-sample:active {
+  background: var(--btn-color);
+}
+
+.btn-simple-solid:hover {
+  background: var(--btn-color);
+  transform: translateY(-2px);
+}
+
+.btn-simple-solid:active {
+  transform: translateY(0);
+}
+
+#task-list { 
+  margin-top: 10px; 
+  max-width: 250px; 
+  max-height: 200px; 
+  overflow-y: auto; 
+}
+    
+.task-item { 
+  border-bottom: 1px solid #c4c4c4; 
+  padding: 5px 0; 
+  font-size: 13px; 
+  position: relative; 
+}
+    
+.task-memo {  
+  padding: 5px 0; 
+  font-size: 13px; 
+  position: relative; 
+}
+    
+.task-time { 
+  color: var(--deadline-text-color); 
+  font-weight: bold; 
+  font-size: 12px; 
+}
+
+.theme-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.theme-btn {
+  width: 50%;
+  padding: 8px 16px;
+  cursor: pointer;
+  border: 1px solid #888;
+  background-color: #f5f5f5;
+  border-radius: 4px;
+}
+
+.theme-btn:hover {
+  background-color: #dcdada;
+}
+
+.theme-btn.active {
+  background-color: var(--btn-color);
+  color: #fff;
+  border-color: var(--btn-color);
+}
+
+.color-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+#magenta-btn {
+  width: 25%;
+  background-color: #fe63ae;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+#yellow-btn {
+  width: 25%;
+  background-color: rgb(250, 201, 24);
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+#green-btn {
+  width: 25%;
+  background-color: #28b14c;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+#blue-btn {
+  width: 25%;
+  background-color: #1eb8ff;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
